@@ -1,0 +1,382 @@
+
+/* ========================================
+   THIẾT LẬP CHUNG
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #f3f6fb;
+    color: #1d2939;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    min-height: 100vh;
+    margin: 0;
+}
+
+a {
+    transition: color .2s ease, background .2s ease;
+}
+
+/* ========================================
+   THANH ĐIỀU HƯỚNG
+======================================== */
+
+.app-nav {
+    background: #102b4e;
+    box-shadow: 0 4px 15px #102b4e20;
+}
+
+.app-nav .navbar-brand {
+    font-size: 1.3rem;
+    letter-spacing: .2px;
+}
+
+.app-nav .nav-link {
+    color: #cbd5e1;
+    padding: 10px 13px;
+    border-radius: 7px;
+    transition: .2s;
+}
+
+.app-nav .nav-link:hover,
+.app-nav .nav-link:focus {
+    color: #fff;
+    background: #ffffff18;
+}
+
+.app-nav .navbar-toggler {
+    border-color: #ffffff70;
+}
+
+/* ========================================
+   TIÊU ĐỀ TRANG
+======================================== */
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.page-heading h1 {
+    font-size: 1.65rem;
+    font-weight: 750;
+    margin: 0;
+}
+
+.muted {
+    color: #667085;
+}
+
+/* ========================================
+   THẺ NỘI DUNG
+======================================== */
+
+.card {
+    border: 0;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #17324d0c;
+}
+
+.card-header {
+    background: #fff;
+    border-bottom: 1px solid #eef1f5;
+    font-weight: 650;
+}
+
+/* ========================================
+   THẺ THỐNG KÊ
+======================================== */
+
+.stat {
+    border-left: 4px solid #2463b5;
+    padding: 20px;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.stat:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px #17324d14;
+}
+
+.stat strong {
+    display: block;
+    font-size: 2rem;
+    font-weight: 750;
+    color: #172b4d;
+}
+
+/* ========================================
+   NÚT BẤM
+======================================== */
+
+.btn {
+    border-radius: 9px;
+    transition: .2s ease;
+}
+
+.btn-primary {
+    background: #1769e0;
+    border-color: #1769e0;
+}
+
+.btn-primary:hover {
+    background: #1255bd;
+    border-color: #1255bd;
+    transform: translateY(-1px);
+}
+
+.btn-outline-light:hover {
+    color: #102b4e;
+}
+
+/* ========================================
+   FORM VÀ Ô NHẬP LIỆU
+======================================== */
+
+.form-control,
+.form-select {
+    padding: .65rem .8rem;
+    border-color: #d0d5dd;
+    border-radius: 9px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #2463b5;
+    box-shadow: 0 0 0 .2rem #2463b520;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #344054;
+}
+
+/* ========================================
+   BẢNG DỮ LIỆU
+======================================== */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    font-size: .82rem;
+    font-weight: 700;
+    color: #667085;
+    background: #f8fafc;
+    white-space: nowrap;
+    padding: 13px 10px;
+}
+
+.table td {
+    vertical-align: middle;
+    padding: 12px 10px;
+}
+
+.table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.table a {
+    font-weight: 600;
+}
+
+/* ========================================
+   TRẠNG THÁI ĐƠN HÀNG
+======================================== */
+
+.badge {
+    font-weight: 650;
+    padding: .45em .7em;
+    border-radius: 7px;
+}
+
+/* ========================================
+   LỊCH SỬ THEO DÕI
+======================================== */
+
+.timeline {
+    border-left: 2px solid #d8e3f0;
+    margin-left: 10px;
+    padding-left: 22px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 18px;
+}
+
+.timeline-item:before {
+    content: "";
+    position: absolute;
+    left: -29px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #2463b5;
+    border: 2px solid white;
+    box-shadow: 0 0 0 2px #d8e3f0;
+}
+
+/* ========================================
+   KHU VỰC HIỂN THỊ MÃ QR
+======================================== */
+
+.qr-box {
+    min-height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    background: white;
+    padding: 15px;
+}
+
+/* ========================================
+   TRANG ĐĂNG NHẬP
+======================================== */
+
+.login-wrap {
+    max-width: 450px;
+    margin: 6vh auto;
+}
+
+.brand {
+    font-size: 1.8rem;
+    color: #102b4e;
+    font-weight: 800;
+}
+
+/* ========================================
+   CHÂN TRANG
+======================================== */
+
+.app-footer {
+    margin-top: 40px;
+    background: #fff;
+    border-top: 1px solid #e8edf3;
+}
+
+.app-footer .container {
+    line-height: 1.7;
+}
+
+/* ========================================
+   THÔNG BÁO
+======================================== */
+
+.alert {
+    border: 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #17324d0a;
+}
+
+/* ========================================
+   HIỂN THỊ TRÊN ĐIỆN THOẠI
+======================================== */
+
+@media (max-width: 768px) {
+    .page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .page-heading h1 {
+        font-size: 1.4rem;
+    }
+
+    .stat {
+        padding: 16px;
+    }
+
+    .stat strong {
+        font-size: 1.7rem;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    .app-nav .navbar-nav {
+        padding-top: 10px;
+    }
+
+    .app-nav .nav-link {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .login-wrap {
+        margin: 25px auto;
+        padding: 0 12px;
+    }
+}
+
+/* ========================================
+   CHẾ ĐỘ IN ĐƠN HÀNG
+======================================== */
+
+.print-order-code {
+    display: none;
+}
+
+@media print {
+
+    body {
+        background: #fff;
+    }
+
+    .app-nav,
+    footer,
+    .page-heading .btn,
+    .order-history,
+    .col-lg-4 > .card + .card,
+    .print-button {
+        display: none !important;
+    }
+
+    .container {
+        max-width: none !important;
+        width: 100% !important;
+        padding: 0 !important;
+    }
+
+    .page-heading {
+        margin: 0 0 12px;
+    }
+
+    .card {
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+        break-inside: avoid;
+    }
+
+    .row {
+        --bs-gutter-x: 1rem;
+    }
+
+    .qr-box {
+        border: 0;
+    }
+
+    .print-order-code {
+        display: inline !important;
+    }
+
+    .tracking-search,
+    .page-heading {
+        display: none !important;
+    }
+
+    .tracking-result {
+        display: block !important;
+    }
+}
